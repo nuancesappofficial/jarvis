@@ -1,0 +1,28 @@
+# --- personal data & secrets (never commit) ---
+.claude_token
+.sign_identity
+chat_history.json
+state.json
+hud.json
+hud.json.tmp
+muted
+voice.txt
+task_order.json
+watch.json
+calendars.json
+projects.json
+cache/
+inbox/
+launchers/
+
+# --- build output / big downloads ---
+Jarvis.app/Contents/MacOS/
+Jarvis.app/Contents/_CodeSignature/
+agenda
+pet/Jarvis
+tts/.venv/
+tts/*.onnx
+tts/*.bin
+*.log
+.DS_Store
+__pycache__/

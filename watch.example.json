@@ -1,0 +1,13 @@
+[
+  {
+    "kind": "WATCH",
+    "label": "the offer letter",
+    "from": [
+      "university.edu"
+    ],
+    "subject": [
+      "offer",
+      "admission"
+    ]
+  }
+]

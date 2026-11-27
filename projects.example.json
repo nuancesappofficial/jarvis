@@ -1,0 +1,19 @@
+[
+  {
+    "id": "school",
+    "label": "SCHOOL",
+    "name": "School applications",
+    "dir": "/Users/you/applications",
+    "dashboard": "/Users/you/jarvis/launchers/open_dashboard.sh school",
+    "status": "python3 dashboard/status_brief.py",
+    "checklist": "/Users/you/applications/dashboard/status.json"
+  },
+  {
+    "id": "blog",
+    "label": "BLOG",
+    "name": "My blog",
+    "dir": "/Users/you/blog",
+    "dashboard": "open http://127.0.0.1:4000",
+    "status": "git log --oneline -10"
+  }
+]
